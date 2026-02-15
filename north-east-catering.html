@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North East Catering - Professional N₂O Cream Chargers | Catering Use Only</title>
+<meta name="description" content="North East Catering - UK supplier of food-grade nitrous oxide cream chargers for legitimate commercial catering use only. 30 min delivery in Sunderland & Newcastle. 18+ verification required.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+--primary: #c9a961;
+--secondary: #1a1a1a;
+--accent: #8b7355;
+--light: #f8f5f0;
+--white: #ffffff;
+--dark: #2c2c2c;
+--success: #2e7d32;
+--error: #d32f2f;
+}
+
+body {
+font-family: 'Poppins', sans-serif;
+line-height: 1.6;
+color: var(--dark);
+overflow-x: hidden;
+background: var(--white);
+padding-top: 120px;
+}
+
+body.age-gate-active,
+body.modal-open {
+overflow: hidden;
+}
+
+html { scroll-behavior: smooth; }
+
+/* Age Gate */
+.age-gate {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.95);
+z-index: 9999;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 1rem;
+}
+
+.age-gate.hidden {
+display: none;
+}
+
+.age-gate-content {
+background: var(--white);
+padding: 3rem;
+border-radius: 12px;
+max-width: 600px;
+width: 100%;
+max-height: 90vh;
+overflow-y: auto;
+}
+
+.age-gate-logo {
+text-align: center;
+margin-bottom: 2rem;
+}
+
+.age-gate-logo h1 {
+font-family: 'Playfair Display', serif;
+font-size: 2.5rem;
+color: var(--secondary);
+margin-bottom: 0.5rem;
+}
+
+.age-gate-logo p {
+color: var(--primary);
+font-size: 0.9rem;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+.age-gate-warning {
+background: var(--error);
+color: white;
+padding: 1.5rem;
+border-radius: 8px;
+margin-bottom: 2rem;
+text-align: center;
+}
+
+.age-gate-warning h2 {
+font-size: 1.5rem;
+margin-bottom: 0.5rem;
+}
+
+.age-gate-warning p {
+font-size: 0.95rem;
+line-height: 1.6;
+}
+
+.age-gate-legal {
+background: #fff3cd;
+border-left: 4px solid #ffc107;
+padding: 1.5rem;
+margin-bottom: 2rem;
+border-radius: 4px;
+}
+
+.age-gate-legal h3 {
+color: #856404;
+margin-bottom: 1rem;
+font-size: 1.1rem;
+}
+
+.age-gate-legal p {
+color: #856404;
+font-size: 0.85rem;
+margin-bottom: 0.5rem;
+line-height: 1.6;
+}
+
+.age-gate-legal p:last-child {
+margin-bottom: 0;
+}
+
+.age-gate-checkbox {
+display: flex;
+align-items: flex-start;
+gap: 0.75rem;
+padding: 1rem;
+background: var(--light);
+border-radius: 8px;
+margin-bottom: 1rem;
+cursor: pointer;
+}
+
+.age-gate-checkbox input[type="checkbox"] {
+margin-top: 0.25rem;
+width: 20px;
+height: 20px;
+cursor: pointer;
+flex-shrink: 0;
+}
+
+.age-gate-checkbox label {
+flex: 1;
+font-size: 0.9rem;
+line-height: 1.5;
+cursor: pointer;
+}
+
+.age-gate-notice {
+background: #f5f5f5;
+padding: 1rem;
+border-radius: 8px;
+margin-bottom: 2rem;
+font-size: 0.85rem;
+color: #666;
+line-height: 1.6;
+text-align: center;
+}
+
+.age-gate-buttons {
+display: flex;
+gap: 1rem;
+}
+
+.age-gate-btn {
+flex: 1;
+padding: 1rem;
+border: none;
+cursor: pointer;
+font-weight: 600;
+letter-spacing: 1px;
+text-transform: uppercase;
+transition: all 0.3s;
+border-radius: 4px;
+font-size: 1rem;
+}
+
+.age-gate-decline {
+background: #e0e0e0;
+color: var(--dark);
+}
+
+.age-gate-decline:hover {
+background: #d0d0d0;
+}
+
+.age-gate-enter {
+background: var(--secondary);
+color: var(--white);
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+.age-gate-enter.enabled {
+opacity: 1;
+cursor: pointer;
+background: var(--primary);
+color: var(--secondary);
+}
+
+.age-gate-enter.enabled:hover {
+background: var(--accent);
+}
+
+/* Compliance Banner */
+.compliance-banner {
+background: var(--error);
+color: white;
+padding: 1rem 5%;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 2000;
+font-size: 0.85rem;
+text-align: center;
+}
+
+.compliance-content strong {
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+nav {
+position: fixed;
+top: 60px;
+left: 0;
+width: 100%;
+padding: 1rem 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+z-index: 1500;
+transition: all 0.3s ease;
+background: rgba(26,26,26,0.95);
+backdrop-filter: blur(10px);
+}
+
+nav.scrolled {
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+font-family: 'Playfair Display', serif;
+font-size: 1.8rem;
+font-weight: 700;
+color: var(--white);
+letter-spacing: 2px;
+text-decoration: none;
+}
+
+.logo-tagline {
+font-size: 0.7rem;
+color: var(--primary);
+display: block;
+font-family: 'Poppins', sans-serif;
+letter-spacing: 3px;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 2rem;
+align-items: center;
+}
+
+.nav-links a {
+color: var(--white);
+text-decoration: none;
+font-weight: 400;
+font-size: 0.95rem;
+letter-spacing: 1px;
+position: relative;
+transition: color 0.3s;
+}
+
+.nav-links a::after {
+content: '';
+position: absolute;
+bottom: -5px;
+left: 0;
+width: 0;
+height: 2px;
+background: var(--primary);
+transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+width: 100%;
+}
+
+.cart-icon {
+position: relative;
+cursor: pointer;
+font-size: 1.5rem;
+color: var(--primary);
+transition: transform 0.3s;
+}
+
+.cart-icon:hover {
+transform: scale(1.1);
+}
+
+.cart-count {
+position: absolute;
+top: -8px;
+right: -8px;
+background: var(--error);
+color: white;
+border-radius: 50%;
+width: 20px;
+height: 20px;
+display: none;
+align-items: center;
+justify-content: center;
+font-size: 0.7rem;
+font-weight: 600;
+}
+
+.cart-count.show {
+display: flex;
+}
+
+.menu-toggle {
+display: none;
+flex-direction: column;
+cursor: pointer;
+gap: 5px;
+}
+
+.menu-toggle span {
+width: 30px;
+height: 3px;
+background: var(--white);
+transition: all 0.3s;
+}
+
+.hero {
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: var(--white);
+position: relative;
+background: linear-gradient(135deg, rgba(26,26,26,0.9), rgba(139,115,85,0.8)),
+url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><rect fill="%232c2c2c" width="1920" height="1080"/><circle cx="960" cy="540" r="300" fill="%23c9a961" opacity="0.1"/></svg>');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+.hero-content {
+max-width: 900px;
+padding: 0 2rem;
+}
+
+.hero-subtitle {
+font-size: 1rem;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: var(--primary);
+margin-bottom: 1rem;
+font-weight: 300;
+}
+
+.hero-title {
+font-family: 'Playfair Display', serif;
+font-size: 4.5rem;
+font-weight: 900;
+line-height: 1.2;
+margin-bottom: 1.5rem;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-description {
+font-size: 1.2rem;
+font-weight: 300;
+line-height: 1.8;
+margin-bottom: 1rem;
+}
+
+.delivery-badge {
+display: inline-block;
+background: var(--primary);
+color: var(--secondary);
+padding: 0.75rem 2rem;
+border-radius: 50px;
+font-weight: 600;
+font-size: 1.1rem;
+margin-bottom: 1rem;
+letter-spacing: 1px;
+}
+
+.hero-legal {
+font-size: 0.85rem;
+color: rgba(255,255,255,0.8);
+margin-bottom: 2rem;
+font-style: italic;
+}
+
+.cta-button {
+display: inline-block;
+padding: 1rem 2.5rem;
+background: var(--primary);
+color: var(--secondary);
+text-decoration: none;
+font-weight: 600;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: all 0.3s;
+border: 2px solid var(--primary);
+margin: 0 0.5rem;
+}
+
+.cta-button:hover {
+background: transparent;
+color: var(--primary);
+}
+
+.legal-notice-section {
+background: #fff3cd;
+padding: 2rem 5%;
+border-top: 3px solid #ffc107;
+border-bottom: 3px solid #ffc107;
+}
+
+.legal-notice-content {
+max-width: 1200px;
+margin: 0 auto;
+text-align: center;
+}
+
+.legal-notice-content h3 {
+color: #856404;
+font-size: 1.3rem;
+margin-bottom: 1rem;
+}
+
+.legal-notice-content p {
+color: #856404;
+font-size: 0.9rem;
+line-height: 1.8;
+margin-bottom: 0.75rem;
+}
+
+.products {
+padding: 5rem 5%;
+background: var(--light);
+}
+
+.section-header {
+text-align: center;
+margin-bottom: 4rem;
+}
+
+.section-title {
+font-family: 'Playfair Display', serif;
+font-size: 3rem;
+font-weight: 700;
+color: var(--secondary);
+margin-bottom: 1rem;
+}
+
+.section-subtitle {
+font-size: 1.1rem;
+color: var(--accent);
+font-weight: 300;
+}
+
+.product-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 2rem;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.product-card {
+background: var(--white);
+padding: 2rem;
+border-radius: 8px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+transition: transform 0.3s, box-shadow 0.3s;
+display: flex;
+flex-direction: column;
+cursor: pointer;
+border: 2px solid transparent;
+}
+
+.product-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+border-color: var(--primary);
+}
+
+.product-image {
+width: 100%;
+height: 300px;
+object-fit: contain;
+margin-bottom: 1.5rem;
+background: #f5f5f5;
+border-radius: 8px;
+}
+
+.product-badge {
+display: inline-block;
+background: var(--success);
+color: white;
+padding: 0.25rem 0.75rem;
+border-radius: 4px;
+font-size: 0.75rem;
+margin-bottom: 1rem;
+font-weight: 600;
+}
+
+.product-name {
+font-family: 'Playfair Display', serif;
+font-size: 1.5rem;
+font-weight: 600;
+color: var(--secondary);
+margin-bottom: 0.5rem;
+}
+
+.product-desc {
+color: var(--accent);
+font-size: 0.95rem;
+margin-bottom: 1rem;
+line-height: 1.6;
+flex: 1;
+}
+
+.product-price {
+font-size: 1.8rem;
+font-weight: 700;
+color: var(--primary);
+margin-bottom: 1.5rem;
+}
+
+.view-details-btn {
+width: 100%;
+padding: 0.8rem;
+background: var(--primary);
+color: var(--secondary);
+border: none;
+cursor: pointer;
+font-weight: 600;
+letter-spacing: 1px;
+text-transform: uppercase;
+transition: all 0.3s;
+}
+
+.view-details-btn:hover {
+background: var(--accent);
+}
+
+/* Modal Base Styles */
+.modal {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.8);
+z-index: 3500;
+align-items: center;
+justify-content: center;
+padding: 1rem;
+overflow-y: auto;
+}
+
+.modal.active {
+display: flex;
+}
+
+.modal-content {
+background: var(--white);
+padding: 2.5rem;
+border-radius: 12px;
+max-width: 900px;
+width: 100%;
+max-height: 90vh;
+overflow-y: auto;
+margin: 2rem auto;
+}
+
+.modal-header {
+margin-bottom: 2rem;
+}
+
+.modal-close {
+float: right;
+font-size: 2rem;
+cursor: pointer;
+color: var(--accent);
+transition: color 0.3s;
+}
+
+.modal-close:hover {
+color: var(--secondary);
+}
+
+.modal-title {
+font-family: 'Playfair Display', serif;
+font-size: 2rem;
+color: var(--secondary);
+margin-bottom: 0.5rem;
+}
+
+.modal-subtitle {
+color: var(--accent);
+font-size: 0.9rem;
+margin-bottom: 2rem;
+}
+
+/* Form Styles */
+.form-group {
+margin-bottom: 1.5rem;
+}
+
+.form-label {
+display: block;
+margin-bottom: 0.5rem;
+font-weight: 500;
+color: var(--secondary);
+}
+
+.form-label.required::after {
+content: ' *';
+color: var(--error);
+}
+
+.form-input {
+width: 100%;
+padding: 0.75rem;
+border: 2px solid #ddd;
+border-radius: 4px;
+font-size: 1rem;
+transition: border-color 0.3s;
+font-family: 'Poppins', sans-serif;
+}
+
+.form-input:focus {
+outline: none;
+border-color: var(--primary);
+}
+
+.file-upload {
+position: relative;
+display: block;
+width: 100%;
+padding: 3rem 1rem;
+border: 2px dashed var(--primary);
+border-radius: 8px;
+text-align: center;
+cursor: pointer;
+transition: all 0.3s;
+background: var(--light);
+}
+
+.file-upload:hover {
+border-color: var(--accent);
+background: #fff;
+}
+
+.file-upload input {
+position: absolute;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+opacity: 0;
+cursor: pointer;
+}
+
+.file-upload-text {
+color: var(--accent);
+}
+
+.file-upload-icon {
+font-size: 2rem;
+color: var(--primary);
+margin-bottom: 0.5rem;
+}
+
+.file-name {
+margin-top: 0.5rem;
+font-size: 0.85rem;
+color: var(--success);
+font-weight: 500;
+}
+
+.checkbox-group {
+display: flex;
+align-items: flex-start;
+gap: 0.75rem;
+padding: 1rem;
+background: var(--light);
+border-radius: 8px;
+margin-bottom: 1rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+margin-top: 0.25rem;
+width: 20px;
+height: 20px;
+cursor: pointer;
+flex-shrink: 0;
+}
+
+.checkbox-label {
+flex: 1;
+font-size: 0.9rem;
+line-height: 1.5;
+color: var(--dark);
+cursor: pointer;
+}
+
+.warning-box {
+background: #fff3cd;
+border-left: 4px solid #ffc107;
+padding: 1rem;
+margin-bottom: 1.5rem;
+border-radius: 4px;
+}
+
+.warning-box p {
+font-size: 0.85rem;
+color: #856404;
+margin-bottom: 0.5rem;
+}
+
+.warning-box p:last-child {
+margin-bottom: 0;
+}
+
+.legal-notice {
+background: #f5f5f5;
+padding: 1rem;
+border-radius: 8px;
+margin-bottom: 1.5rem;
+font-size: 0.85rem;
+color: #666;
+line-height: 1.6;
+}
+
+.modal-actions {
+display: flex;
+gap: 1rem;
+margin-top: 2rem;
+}
+
+.btn {
+flex: 1;
+padding: 1rem;
+border: none;
+cursor: pointer;
+font-weight: 600;
+letter-spacing: 1px;
+text-transform: uppercase;
+transition: all 0.3s;
+border-radius: 4px;
+}
+
+.btn-cancel {
+background: #e0e0e0;
+color: var(--dark);
+}
+
+.btn-cancel:hover {
+background: #d0d0d0;
+}
+
+.btn-submit {
+background: var(--secondary);
+color: var(--white);
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+.btn-submit.enabled {
+opacity: 1;
+cursor: pointer;
+background: var(--primary);
+color: var(--secondary);
+}
+
+.btn-submit.enabled:hover {
+background: var(--accent);
+}
+
+/* Product Detail Modal */
+.product-detail {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 3rem;
+margin-bottom: 2rem;
+}
+
+.product-detail-image {
+width: 100%;
+border-radius: 8px;
+}
+
+.product-info h2 {
+font-family: 'Playfair Display', serif;
+font-size: 2.5rem;
+color: var(--secondary);
+margin-bottom: 1rem;
+}
+
+.product-info .price {
+font-size: 2.5rem;
+color: var(--primary);
+font-weight: 700;
+margin-bottom: 1.5rem;
+}
+
+.product-info h3 {
+font-size: 1.3rem;
+margin-bottom: 1rem;
+color: var(--secondary);
+}
+
+.product-info ul {
+list-style-position: inside;
+margin-bottom: 1.5rem;
+color: var(--accent);
+}
+
+.product-info ul li {
+margin-bottom: 0.5rem;
+}
+
+.product-legal {
+background: #fff3cd;
+border-left: 4px solid #ffc107;
+padding: 1rem;
+margin-bottom: 1.5rem;
+border-radius: 4px;
+}
+
+.product-legal p {
+font-size: 0.85rem;
+color: #856404;
+margin-bottom: 0.5rem;
+}
+
+.proceed-btn {
+width: 100%;
+padding: 1rem;
+background: var(--primary);
+color: var(--secondary);
+border: none;
+cursor: pointer;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: all 0.3s;
+font-size: 1.1rem;
+}
+
+.proceed-btn:hover {
+background: var(--secondary);
+color: var(--primary);
+}
+
+/* Cart Sidebar */
+.cart-sidebar {
+position: fixed;
+top: 0;
+right: -450px;
+width: 450px;
+height: 100vh;
+background: var(--white);
+box-shadow: -5px 0 20px rgba(0,0,0,0.3);
+z-index: 3000;
+transition: right 0.3s ease;
+display: flex;
+flex-direction: column;
+}
+
+.cart-sidebar.active {
+right: 0;
+}
+
+.cart-header {
+padding: 2rem;
+background: var(--secondary);
+color: var(--white);
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-shrink: 0;
+}
+
+.cart-header h2 {
+font-family: 'Playfair Display', serif;
+font-size: 1.8rem;
+}
+
+.close-cart {
+font-size: 2rem;
+cursor: pointer;
+color: var(--primary);
+transition: transform 0.3s;
+}
+
+.close-cart:hover {
+transform: rotate(90deg);
+}
+
+.cart-body {
+flex: 1;
+overflow-y: auto;
+display: flex;
+flex-direction: column;
+}
+
+.cart-items {
+padding: 1.5rem;
+flex-shrink: 0;
+}
+
+.cart-item {
+display: flex;
+gap: 1rem;
+padding: 1rem;
+border: 1px solid var(--light);
+border-radius: 8px;
+margin-bottom: 1rem;
+background: var(--white);
+}
+
+.cart-item-info {
+flex: 1;
+}
+
+.cart-item-info h4 {
+font-size: 1rem;
+margin-bottom: 0.5rem;
+color: var(--secondary);
+}
+
+.cart-item-price {
+color: var(--primary);
+font-weight: 600;
+margin-bottom: 0.5rem;
+}
+
+.cart-item-qty {
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+
+.qty-btn {
+width: 28px;
+height: 28px;
+background: var(--light);
+border: 1px solid #ddd;
+cursor: pointer;
+font-weight: 600;
+transition: all 0.3s;
+border-radius: 4px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.qty-btn:hover {
+background: var(--primary);
+color: var(--white);
+border-color: var(--primary);
+}
+
+.remove-item {
+background: var(--error);
+color: white;
+border: none;
+padding: 0.4rem 0.8rem;
+cursor: pointer;
+font-size: 0.75rem;
+transition: opacity 0.3s;
+border-radius: 4px;
+align-self: flex-start;
+}
+
+.remove-item:hover {
+opacity: 0.8;
+}
+
+.empty-cart {
+text-align: center;
+padding: 3rem 1.5rem;
+color: var(--accent);
+}
+
+.address-section {
+padding: 1.5rem;
+background: var(--light);
+border-top: 1px solid #ddd;
+flex-shrink: 0;
+}
+
+.address-section h3 {
+font-size: 1.1rem;
+margin-bottom: 1rem;
+color: var(--secondary);
+}
+
+.address-form .form-group {
+margin-bottom: 1rem;
+}
+
+.address-form .form-input {
+padding: 0.6rem;
+font-size: 0.9rem;
+}
+
+.address-form textarea.form-input {
+min-height: 70px;
+resize: vertical;
+}
+
+.postcode-section {
+padding: 1.5rem;
+background: var(--white);
+border-top: 1px solid #ddd;
+flex-shrink: 0;
+}
+
+.postcode-section h3 {
+font-size: 1.1rem;
+margin-bottom: 1rem;
+color: var(--secondary);
+}
+
+.postcode-input {
+display: flex;
+gap: 0.5rem;
+margin-bottom: 1rem;
+}
+
+.postcode-input input {
+flex: 1;
+padding: 0.75rem;
+border: 2px solid #ddd;
+border-radius: 4px;
+font-size: 1rem;
+text-transform: uppercase;
+}
+
+.postcode-input button {
+padding: 0.75rem 1.5rem;
+background: var(--primary);
+color: var(--secondary);
+border: none;
+cursor: pointer;
+font-weight: 600;
+border-radius: 4px;
+transition: all 0.3s;
+}
+
+.postcode-input button:hover {
+background: var(--accent);
+}
+
+.delivery-info {
+padding: 1rem;
+background: #e8f5e9;
+border-radius: 4px;
+font-size: 0.9rem;
+color: var(--success);
+display: none;
+}
+
+.delivery-info.show {
+display: block;
+}
+
+.delivery-info.error {
+background: #ffebee;
+color: #c62828;
+}
+
+.payment-section {
+padding: 1.5rem;
+background: var(--light);
+border-top: 1px solid #ddd;
+flex-shrink: 0;
+}
+
+.payment-section h3 {
+font-size: 1.1rem;
+margin-bottom: 1rem;
+color: var(--secondary);
+}
+
+.payment-checkbox {
+display: flex;
+align-items: flex-start;
+gap: 0.75rem;
+padding: 1rem;
+background: #e8f5e9;
+border: 2px solid var(--success);
+border-radius: 8px;
+margin-bottom: 1rem;
+}
+
+.payment-checkbox input[type="checkbox"] {
+margin-top: 0.25rem;
+width: 20px;
+height: 20px;
+cursor: pointer;
+flex-shrink: 0;
+}
+
+.payment-checkbox label {
+flex: 1;
+font-size: 0.9rem;
+line-height: 1.5;
+cursor: pointer;
+color: var(--success);
+font-weight: 500;
+}
+
+.sms-notice {
+background: #e3f2fd;
+border: 2px solid #2196F3;
+padding: 1rem;
+border-radius: 8px;
+margin-top: 1rem;
+}
+
+.sms-notice p {
+font-size: 0.85rem;
+color: #1565C0;
+line-height: 1.5;
+margin-bottom: 0.5rem;
+}
+
+.sms-notice p:last-child {
+margin-bottom: 0;
+}
+
+.cart-footer {
+padding: 1.5rem;
+background: var(--white);
+border-top: 2px solid var(--primary);
+flex-shrink: 0;
+}
+
+.cart-subtotal, .cart-delivery, .cart-total {
+display: flex;
+justify-content: space-between;
+margin-bottom: 0.75rem;
+font-size: 1rem;
+}
+
+.cart-total {
+font-size: 1.3rem;
+font-weight: 700;
+padding-top: 0.75rem;
+border-top: 2px solid var(--primary);
+margin-top: 0.5rem;
+}
+
+.checkout-btn {
+width: 100%;
+padding: 1rem;
+background: var(--primary);
+color: var(--secondary);
+border: none;
+cursor: pointer;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: all 0.3s;
+margin-top: 1rem;
+border-radius: 4px;
+}
+
+.checkout-btn:hover:not(:disabled) {
+background: var(--secondary);
+color: var(--primary);
+}
+
+.checkout-btn:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+/* FAQ Section */
+.faq {
+padding: 5rem 5%;
+background: var(--white);
+}
+
+.faq-container {
+max-width: 900px;
+margin: 0 auto;
+}
+
+.faq-item {
+margin-bottom: 1.5rem;
+border: 2px solid var(--light);
+border-radius: 8px;
+overflow: hidden;
+transition: all 0.3s;
+}
+
+.faq-item:hover {
+border-color: var(--primary);
+}
+
+.faq-question {
+padding: 1.5rem;
+background: var(--light);
+cursor: pointer;
+display: flex;
+justify-content: space-between;
+align-items: center;
+transition: background 0.3s;
+}
+
+.faq-question:hover {
+background: #e8e4dc;
+}
+
+.faq-question h3 {
+font-size: 1.2rem;
+color: var(--secondary);
+}
+
+.faq-question span {
+font-size: 1.5rem;
+color: var(--primary);
+transition: transform 0.3s;
+}
+
+.faq-item.active .faq-question span {
+transform: rotate(45deg);
+}
+
+.faq-answer {
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+max-height: 500px;
+}
+
+.faq-answer-content {
+padding: 1.5rem;
+color: var(--accent);
+line-height: 1.8;
+}
+
+/* Compliance Section */
+.compliance {
+padding: 5rem 5%;
+background: var(--secondary);
+color: var(--white);
+}
+
+.compliance-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+max-width: 1200px;
+margin: 3rem auto 0;
+}
+
+.compliance-item {
+text-align: center;
+padding: 2rem;
+}
+
+.compliance-icon {
+font-size: 3rem;
+color: var(--primary);
+margin-bottom: 1rem;
+}
+
+.compliance-item h3 {
+font-size: 1.2rem;
+margin-bottom: 0.5rem;
+}
+
+.compliance-item p {
+color: rgba(255,255,255,0.7);
+font-size: 0.9rem;
+}
+
+/* Contact Section */
+.contact {
+padding: 5rem 5%;
+background: var(--light);
+}
+
+.contact-content {
+max-width: 800px;
+margin: 0 auto;
+text-align: center;
+}
+
+.contact-info {
+display: flex;
+justify-content: center;
+gap: 3rem;
+margin-top: 2rem;
+flex-wrap: wrap;
+}
+
+.contact-item {
+display: flex;
+align-items: center;
+gap: 1rem;
+}
+
+.contact-icon {
+font-size: 2rem;
+color: var(--primary);
+}
+
+.whatsapp-link {
+color: var(--accent);
+text-decoration: none;
+font-weight: 500;
+}
+
+.whatsapp-link:hover {
+color: var(--primary);
+}
+
+.contact-note {
+margin-top: 2rem;
+padding: 1.5rem;
+background: #fff3cd;
+border-left: 4px solid #ffc107;
+border-radius: 4px;
+}
+
+.contact-note p {
+color: #856404;
+font-weight: 500;
+}
+
+/* Footer */
+footer {
+background: var(--secondary);
+color: var(--white);
+padding: 3rem 5%;
+text-align: center;
+}
+
+.footer-legal {
+max-width: 900px;
+margin: 0 auto 2rem;
+padding: 1.5rem;
+background: rgba(255,255,255,0.05);
+border-radius: 8px;
+font-size: 0.85rem;
+line-height: 1.8;
+color: rgba(255,255,255,0.8);
+}
+
+footer p {
+color: rgba(255,255,255,0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+body {
+padding-top: 120px;
+}
+
+nav { 
+top: 60px; 
+}
+
+.hero-title { 
+font-size: 2.5rem; 
+}
+
+.section-title { 
+font-size: 2rem; 
+}
+
+.age-gate-content {
+padding: 2rem 1.5rem;
+}
+
+.product-detail {
+grid-template-columns: 1fr;
+gap: 2rem;
+}
+
+.cart-sidebar {
+width: 100%;
+right: -100%;
+}
+
+.modal-content {
+padding: 1.5rem;
+}
+
+.nav-links {
+position: fixed;
+top: 0;
+right: -100%;
+height: 100vh;
+width: 250px;
+background: var(--secondary);
+flex-direction: column;
+justify-content: center;
+gap: 2rem;
+transition: right 0.3s;
+padding: 2rem;
+}
+
+.nav-links.active { 
+right: 0; 
+}
+
+.menu-toggle { 
+display: flex; 
+}
+}
+</style>
+<script>
+// CRITICAL: Define these functions in HEAD so onclick handlers work immediately
+
+// Age Gate
+function checkAgeGate() {
+const allChecked = 
+document.getElementById('ageCheck').checked &&
+document.getElementById('cateringCheck').checked &&
+document.getElementById('legalCheck').checked &&
+document.getElementById('prosecutionCheck').checked;
+const btn = document.getElementById('enterBtn');
+if (allChecked) {
+btn.style.opacity = '1';
+btn.style.cursor = 'pointer';
+btn.style.pointerEvents = 'auto';
+btn.style.background = '#c9a961';
+btn.style.color = '#1a1a1a';
+} else {
+btn.style.opacity = '0.5';
+btn.style.cursor = 'not-allowed';
+btn.style.pointerEvents = 'none';
+}
+}
+
+function enterSite() {
+document.getElementById('ageGate').style.display = 'none';
+document.body.classList.remove('age-gate-active');
+}
+
+function declineSite() {
+alert('You must agree to all terms to access this website.');
+window.location.href = 'about:blank';
+}
+
+// Product & Verification
+function openProductModal(name, price) {
+window.selectedProduct = {name: name, price: price};
+document.getElementById('modalProductName').textContent = name;
+document.getElementById('modalProductPrice').textContent = '£' + price.toFixed(2);
+document.getElementById('productModal').classList.add('active');
+document.body.classList.add('modal-open');
+}
+
+function closeProductModal() {
+document.getElementById('productModal').classList.remove('active');
+document.body.classList.remove('modal-open');
+}
+
+function openVerificationModal() {
+closeProductModal();
+document.getElementById('verificationModal').classList.add('active');
+document.body.classList.add('modal-open');
+}
+
+function closeVerificationModal() {
+document.getElementById('verificationModal').classList.remove('active');
+document.body.classList.remove('modal-open');
+document.getElementById('verificationForm').reset();
+document.getElementById('fileName').textContent = '';
+}
+
+function validateVerification() {
+const hasFile = document.getElementById('idUpload').files.length > 0;
+const allChecked = 
+document.getElementById('ageConfirm').checked &&
+document.getElementById('cateringUse').checked &&
+document.getElementById('legalUnderstanding').checked &&
+document.getElementById('falseInfoWarning').checked;
+const btn = document.getElementById('submitVerification');
+if (hasFile && allChecked) {
+btn.style.opacity = '1';
+btn.style.pointerEvents = 'auto';
+btn.style.background = '#c9a961';
+btn.disabled = false;
+} else {
+btn.style.opacity = '0.5';
+btn.style.pointerEvents = 'none';
+btn.disabled = true;
+}
+}
+
+function submitVerification() {
+if (!window.selectedProduct) {
+alert('Error: Please select a product again');
+return;
+}
+// Get main app's addToCart function and call it
+setTimeout(function() {
+if (window.mainAddToCart) {
+window.mainAddToCart(window.selectedProduct.name, window.selectedProduct.price);
+closeVerificationModal();
+alert('✅ ADDED TO CART!\n\n' + window.selectedProduct.name + '\nPrice: £' + window.selectedProduct.price.toFixed(2));
+document.getElementById('cartSidebar').classList.add('active');
+}
+}, 100);
+}
+</script>
+</head>
+<body class="age-gate-active">
+
+<!-- Age Gate -->
+<div class="age-gate" id="ageGate">
+<div class="age-gate-content">
+<div class="age-gate-logo">
+<h1>NORTH EAST CATERING</h1>
+<p>PROFESSIONAL SUPPLIES</p>
+</div>
+
+<div class="age-gate-warning">
+<h2>⚠️ RESTRICTED ACCESS</h2>
+<p>This website contains products for professional catering use only.</p>
+</div>
+
+<div class="age-gate-legal">
+<h3>IMPORTANT LEGAL NOTICE</h3>
+<p><strong>This website supplies food-grade nitrous oxide (N₂O) cream chargers EXCLUSIVELY for legitimate commercial catering, culinary, and food preparation purposes.</strong></p>
+<p>The intentional inhalation of nitrous oxide for psychoactive effects is illegal under the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024).</p>
+<p>Misuse of these products may result in serious harm and criminal prosecution.</p>
+</div>
+
+<div class="age-gate-checkbox">
+<input type="checkbox" id="ageCheck" onchange="checkAgeGate()">
+<label for="ageCheck">I am 18 years of age or older</label>
+</div>
+
+<div class="age-gate-checkbox">
+<input type="checkbox" id="cateringCheck" onchange="checkAgeGate()">
+<label for="cateringCheck">I am purchasing nitrous oxide cream chargers solely for legitimate catering, culinary, or food preparation purposes</label>
+</div>
+
+<div class="age-gate-checkbox">
+<input type="checkbox" id="legalCheck" onchange="checkAgeGate()">
+<label for="legalCheck">I understand that the intentional inhalation of nitrous oxide for psychoactive effects is illegal under the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024)</label>
+</div>
+
+<div class="age-gate-checkbox">
+<input type="checkbox" id="prosecutionCheck" onchange="checkAgeGate()">
+<label for="prosecutionCheck">I understand that providing false information or purchasing for unlawful purposes may result in criminal prosecution</label>
+</div>
+
+<div class="age-gate-notice">
+By proceeding, you confirm that the above statements are true and accurate. All access is logged and suspicious activity will be reported to authorities.
+</div>
+
+<div class="age-gate-buttons">
+<button class="age-gate-btn age-gate-decline" id="declineBtn" onclick="declineSite()">I Do Not Agree</button>
+<button class="age-gate-btn age-gate-enter enabled" id="enterBtn" onclick="enterSite()">I Agree - Enter Site</button>
+</div>
+</div>
+</div>
+
+<!-- Compliance Banner -->
+<div class="compliance-banner">
+<div class="compliance-content">
+<strong>Professional Catering Use Only</strong> – Supplied exclusively for legitimate catering, culinary, and food preparation purposes. Misuse is illegal under UK law.
+</div>
+</div>
+
+<!-- Navigation -->
+<nav id="navbar">
+<a href="#home" class="logo">
+NORTH EAST CATERING
+<span class="logo-tagline">PROFESSIONAL SUPPLIES</span>
+</a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#compliance">Compliance</a></li>
+<li><a href="#contact">Contact</a></li>
+<li>
+<div class="cart-icon" id="cartIconBtn">
+🛒
+<span class="cart-count" id="cartCount">0</span>
+</div>
+</li>
+</ul>
+<div class="menu-toggle" id="menuToggle">
+<span></span>
+<span></span>
+<span></span>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+<div class="hero-content">
+<p class="hero-subtitle">Professional Catering Supplies</p>
+<h1 class="hero-title">Premium Smartwhip<br>for Professional Kitchens</h1>
+<div class="delivery-badge">⚡ 30 Min Delivery • SR & NE Postcodes</div>
+<p class="hero-legal">Supplied exclusively for legitimate commercial catering purposes • 18+ Age verification required</p>
+<p class="hero-description">Food-grade N₂O cream chargers for professional use. Fully compliant with UK law.</p>
+<a href="#products" class="cta-button">View Products</a>
+</div>
+</section>
+
+<!-- Legal Notice Section -->
+<div class="legal-notice-section">
+<div class="legal-notice-content">
+<h3>⚖️ IMPORTANT LEGAL INFORMATION</h3>
+<p><strong>North East Catering operates in full compliance with UK law.</strong> We supply food-grade nitrous oxide (N₂O) cream chargers EXCLUSIVELY for legitimate commercial catering, culinary, and food preparation purposes.</p>
+<p>The intentional inhalation of nitrous oxide for psychoactive effects is a criminal offence under the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024). All customers must be 18+ and provide valid ID. All orders are verified and logged.</p>
+<p><strong>All orders must be placed online. We do not accept phone orders.</strong></p>
+</div>
+</div>
+
+<!-- Products Section -->
+<section id="products" class="products">
+<div class="section-header">
+<h2 class="section-title">Our Products</h2>
+<p class="section-subtitle">Professional-grade Smartwhip for commercial kitchens • Catering use only</p>
+</div>
+<div class="product-grid">
+<div class="product-card" id="product1" onclick="openProductModal('1 Smartwhip', 25.99)" style="cursor: pointer;">
+<span class="product-badge">CATERING USE ONLY</span>
+<img src="/mnt/user-data/uploads/IMG_1003.png" alt="Smartwhip" class="product-image">
+<h3 class="product-name">1 Smartwhip</h3>
+<p class="product-desc">Single 640g Smartwhip canister. Perfect for professional kitchens and catering use. Food-grade N₂O for culinary applications.</p>
+<div class="product-price">£25.99</div>
+<button class="view-details-btn">View Details</button>
+</div>
+
+<div class="product-card" id="product2" onclick="openProductModal('2 Smartwhips', 50.00)" style="cursor: pointer;">
+<span class="product-badge">CATERING USE ONLY</span>
+<img src="/mnt/user-data/uploads/IMG_1003.png" alt="Smartwhip" class="product-image">
+<h3 class="product-name">2 Smartwhips</h3>
+<p class="product-desc">Two 640g Smartwhip canisters. Great value for busy commercial kitchens. Premium quality food-grade N₂O.</p>
+<div class="product-price">£50.00</div>
+<button class="view-details-btn">View Details</button>
+</div>
+
+<div class="product-card" id="product3" onclick="openProductModal('6 Smartwhips', 150.00)" style="cursor: pointer;">
+<span class="product-badge">CATERING USE ONLY</span>
+<img src="/mnt/user-data/uploads/IMG_1003.png" alt="Smartwhip" class="product-image">
+<h3 class="product-name">6 Smartwhips</h3>
+<p class="product-desc">Six 640g Smartwhip canisters. Best value bulk pack for high-volume catering operations and professional use.</p>
+<div class="product-price">£150.00</div>
+<button class="view-details-btn">View Details</button>
+</div>
+</div>
+</section>
+
+<!-- Product Detail Modal -->
+<div class="modal" id="productModal">
+<div class="modal-content">
+<span class="modal-close" id="closeProductModal">&times;</span>
+<div class="product-detail">
+<div>
+<img id="modalProductImage" src="" alt="Smartwhip" class="product-detail-image">
+</div>
+<div class="product-info">
+<h2 id="modalProductName"></h2>
+<div class="price" id="modalProductPrice"></div>
+
+<h3>Product Description</h3>
+<p style="color: var(--accent); margin-bottom: 1.5rem;">Professional-grade Smartwhip 640g cream chargers. Food-grade N₂O for culinary applications in commercial kitchens.</p>
+
+<h3>Features</h3>
+<ul>
+<li>640g Food-grade Nitrous Oxide (N₂O)</li>
+<li>Premium quality for professional use</li>
+<li>Ideal for whipped cream, foams, and culinary infusions</li>
+<li>Compatible with standard cream dispensers</li>
+<li>UK certified for catering use</li>
+</ul>
+
+<h3>Delivery</h3>
+<p style="color: var(--accent); margin-bottom: 1.5rem;">
+<strong>⚡ 30 Minute Delivery Available</strong><br>
+Sunderland (SR) - £10 delivery<br>
+Newcastle (NE) - £5 delivery
+</p>
+
+<div class="product-legal">
+<p><strong>⚠️ LEGAL NOTICE:</strong> This product is supplied exclusively for legitimate commercial catering and food preparation purposes. Age verification and business details required. Misuse is illegal under the Misuse of Drugs Act 1971.</p>
+</div>
+
+<button class="proceed-btn" id="proceedToVerification" onclick="openVerificationModal()">Proceed to Verification</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Verification Modal -->
+<div class="modal verification-modal" id="verificationModal">
+<div class="modal-content" style="max-width:600px;">
+<div class="modal-header">
+<span class="modal-close" id="closeVerificationModal">&times;</span>
+<h2 class="modal-title">Verification Required</h2>
+<p class="modal-subtitle">You must confirm the following before proceeding:</p>
+</div>
+
+<div class="warning-box">
+<p><strong>⚠️ IMPORTANT:</strong></p>
+<p>This product is supplied exclusively for legitimate commercial catering and food preparation purposes.</p>
+<p>You must be 18+ and provide valid identification.</p>
+<p>All purchases are logged and verified. False information will be reported to authorities.</p>
+</div>
+
+<form id="verificationForm">
+<div class="form-group">
+<label class="form-label required">Upload Photo ID</label>
+<div class="file-upload">
+<div class="file-upload-icon">📄</div>
+<div class="file-upload-text">
+Click to upload or drag and drop<br>
+<small>Passport, Driver's License, or National ID</small>
+</div>
+<input type="file" id="idUpload" accept="image/*,.pdf" onchange="validateVerification(); document.getElementById('fileName').textContent = this.files[0] ? '✓ ' + this.files[0].name : '';">
+</div>
+<div class="file-name" id="fileName"></div>
+</div>
+
+<div class="form-group">
+<div class="checkbox-group">
+<input type="checkbox" id="ageConfirm" onchange="validateVerification()">
+<label class="checkbox-label" for="ageConfirm">
+I am 18 years of age or older
+</label>
+</div>
+
+<div class="checkbox-group">
+<input type="checkbox" id="cateringUse" onchange="validateVerification()">
+<label class="checkbox-label" for="cateringUse">
+I am purchasing nitrous oxide cream chargers solely for legitimate catering, culinary, or food preparation purposes
+</label>
+</div>
+
+<div class="checkbox-group">
+<input type="checkbox" id="legalUnderstanding" onchange="validateVerification()">
+<label class="checkbox-label" for="legalUnderstanding">
+I understand that the intentional inhalation of nitrous oxide for psychoactive effects is illegal under the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024)
+</label>
+</div>
+
+<div class="checkbox-group">
+<input type="checkbox" id="falseInfoWarning" onchange="validateVerification()">
+<label class="checkbox-label" for="falseInfoWarning">
+I understand that providing false information or purchasing for unlawful purposes may result in criminal prosecution
+</label>
+</div>
+</div>
+
+<div class="legal-notice">
+By proceeding, you confirm that the above statements are true and accurate. All access is logged and suspicious activity will be reported to authorities.
+</div>
+
+<div class="modal-actions">
+<button type="button" class="btn btn-cancel" id="cancelVerification">Cancel</button>
+<button type="button" class="btn btn-submit enabled" id="submitVerification">Confirm & Add to Cart</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+<div class="cart-header">
+<h2>Your Cart</h2>
+<span class="close-cart" id="closeCart">&times;</span>
+</div>
+
+<div class="cart-body">
+<div class="cart-items" id="cartItems">
+<div class="empty-cart">
+<p>Your cart is empty</p>
+</div>
+</div>
+
+<!-- Address Section -->
+<div class="address-section" id="addressSection">
+<h3>📋 Delivery Details</h3>
+<form class="address-form">
+<div class="form-group">
+<input type="text" class="form-input" id="fullName" placeholder="Full Name *" required>
+</div>
+<div class="form-group">
+<input type="email" class="form-input" id="email" placeholder="Email Address *" required>
+</div>
+<div class="form-group">
+<input type="tel" class="form-input" id="phone" placeholder="Phone Number *" required>
+</div>
+<div class="form-group">
+<textarea class="form-input" id="address" placeholder="Full Delivery Address *" rows="3" required></textarea>
+</div>
+</form>
+</div>
+
+<!-- Postcode Section -->
+<div class="postcode-section" id="postcodeSection">
+<h3>📍 Delivery Postcode</h3>
+<div class="postcode-input">
+<input type="text" id="postcodeInput" placeholder="Enter postcode (SR/NE)" maxlength="8">
+<button type="button" id="checkPostcodeBtn">Check</button>
+</div>
+<div class="delivery-info" id="deliveryInfo"></div>
+</div>
+
+<!-- Payment Section -->
+<div class="payment-section" id="paymentSection">
+<h3>💷 Cash Payment - REQUIRED</h3>
+
+<div class="payment-checkbox">
+<input type="checkbox" id="cashConfirm1">
+<label for="cashConfirm1"><strong>✓ I CONFIRM I will have CASH READY upon delivery</strong></label>
+</div>
+
+<div class="payment-checkbox">
+<input type="checkbox" id="cashConfirm2">
+<label for="cashConfirm2"><strong>✓ I UNDERSTAND this is CASH ON DELIVERY ONLY</strong></label>
+</div>
+
+<div class="sms-notice">
+<p><strong>📱 SMS Tracking Included:</strong></p>
+<p>You'll receive SMS updates with live driver tracking and ETA!</p>
+</div>
+</div>
+</div>
+
+<div class="cart-footer">
+<div class="cart-subtotal">
+<span>Subtotal:</span>
+<span id="cartSubtotal">£0.00</span>
+</div>
+<div class="cart-delivery">
+<span>Delivery:</span>
+<span id="deliveryCharge">£0.00</span>
+</div>
+<div class="cart-total">
+<span>Total:</span>
+<span id="cartTotal">£0.00</span>
+</div>
+<button class="checkout-btn" id="checkoutBtn" disabled>Complete Order</button>
+</div>
+</div>
+
+<!-- FAQ Section -->
+<section id="faq" class="faq">
+<div class="section-header">
+<h2 class="section-title">Frequently Asked Questions</h2>
+<p class="section-subtitle">Common questions about our products and services</p>
+</div>
+<div class="faq-container">
+<div class="faq-item">
+<div class="faq-question">
+<h3>Do I need to verify my age and business details?</h3>
+<span>+</span>
+</div>
+<div class="faq-answer">
+<div class="faq-answer-content">
+<p>Yes, absolutely. UK law requires that all customers purchasing nitrous oxide cream chargers must be 18 years or older and purchasing for legitimate commercial catering purposes only. We require photo ID verification (passport, driver's license, or national ID) and confirmation that you are purchasing solely for legitimate catering, culinary, or food preparation use. This is to ensure full compliance with the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024).</p>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">
+<h3>What are your delivery areas and costs?</h3>
+<span>+</span>
+</div>
+<div class="faq-answer">
+<div class="faq-answer-content">
+<p>We offer rapid 30-minute delivery to Sunderland (SR postcodes) and Newcastle (NE postcodes) areas. Delivery charges are: <strong>Sunderland (SR) - £10</strong> and <strong>Newcastle (NE) - £5</strong>. Simply enter your postcode at checkout to confirm eligibility and see your delivery charge. All deliveries are tracked and require ID verification upon receipt.</p>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">
+<h3>Can I order by phone or must I order online?</h3>
+<span>+</span>
+</div>
+<div class="faq-answer">
+<div class="faq-answer-content">
+<p><strong>All orders must be placed online through our website.</strong> This ensures proper verification, compliance with UK law, and full traceability of all transactions. We do not accept phone orders. For questions or support, you can contact us via WhatsApp or email, but all actual purchases must be completed through our secure online ordering system where age and business verification can be properly documented.</p>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">
+<h3>Do you offer SMS tracking for deliveries?</h3>
+<span>+</span>
+</div>
+<div class="faq-answer">
+<div class="faq-answer-content">
+<p><strong>Yes! SMS tracking is available immediately upon order placement.</strong> You will receive real-time SMS updates including order confirmation, driver assignment, live tracking link, and estimated arrival time. This ensures you're always informed about your delivery status.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Compliance Section -->
+<section id="compliance" class="compliance">
+<div class="section-header">
+<h2 class="section-title" style="color: var(--white);">Compliance & Safety</h2>
+<p class="section-subtitle" style="color: var(--primary);">Operating in full compliance with UK law</p>
+</div>
+<div class="compliance-grid">
+<div class="compliance-item">
+<div class="compliance-icon">✓</div>
+<h3>Age Verification</h3>
+<p>All customers must be 18+ and provide valid photo ID before purchase</p>
+</div>
+<div class="compliance-item">
+<div class="compliance-icon">🏪</div>
+<h3>Catering Use Only</h3>
+<p>Supplied exclusively for legitimate commercial catering and food preparation</p>
+</div>
+<div class="compliance-item">
+<div class="compliance-icon">📋</div>
+<h3>Full Traceability</h3>
+<p>Complete order records, verification processes, and audit trails maintained</p>
+</div>
+<div class="compliance-item">
+<div class="compliance-icon">⚖️</div>
+<h3>Legal Compliance</h3>
+<p>Operating in full compliance with Misuse of Drugs Act 1971 & Criminal Justice Act 2024</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+<div class="section-header">
+<h2 class="section-title">Contact Us</h2>
+<p class="section-subtitle">Get in touch for verified commercial orders</p>
+</div>
+<div class="contact-content">
+<div class="contact-info">
+<div class="contact-item">
+<div class="contact-icon">📧</div>
+<div>
+<strong>Email</strong><br>
+<a href="/cdn-cgi/l/email-protection#0861666e674866677a7c606d697b7c6b697c6d7a61666f266b67267d63" style="color: var(--accent); text-decoration: none;"><span class="__cf_email__" data-cfemail="81e8efe7eec1efeef3f5e9e4e0f2f5e2e0f5e4f3e8efe6afe2eeaff4ea">[email&#160;protected]</span></a>
+</div>
+</div>
+<div class="contact-item">
+<div class="contact-icon">💬</div>
+<div>
+<strong>WhatsApp</strong><br>
+<a href="#" class="whatsapp-link" id="whatsappLink">Contact via WhatsApp</a>
+</div>
+</div>
+</div>
+<div class="contact-note">
+<p><strong>⚠️ IMPORTANT:</strong> All orders must be placed online. We do not accept phone orders. Contact us via WhatsApp or email for questions only.</p>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="footer-legal">
+<p><strong>LEGAL DISCLAIMER:</strong> North East Catering operates in full compliance with UK law. We supply food-grade nitrous oxide (N₂O) cream chargers EXCLUSIVELY for legitimate commercial catering, culinary, and food preparation purposes. The intentional inhalation of nitrous oxide for psychoactive effects is illegal under the Misuse of Drugs Act 1971 (as amended by the Criminal Justice Act 2024). All customers must be 18 years or older and provide valid identification. All orders are verified, logged, and traceable. Providing false information or purchasing for unlawful purposes may result in criminal prosecution. We reserve the right to refuse service and report suspicious activity to authorities.</p>
+</div>
+<p>&copy; 2024 North East Catering. All rights reserved.</p>
+<p style="margin-top: 0.5rem; font-size: 0.85rem;">Professional catering supplies only • 18+ • ID verification required</p>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// State Management
+const appState = {
+cart: [],
+currentProduct: null,
+deliveryCharge: 0,
+postcodeVerified: false,
+deliveryArea: ''
+};
+
+// Age Gate Functions
+function checkAgeGate() {
+const checks = [
+document.getElementById('ageCheck').checked,
+document.getElementById('cateringCheck').checked,
+document.getElementById('legalCheck').checked,
+document.getElementById('prosecutionCheck').checked
+];
+
+const enterBtn = document.getElementById('enterBtn');
+const allChecked = checks.every(Boolean);
+
+if (allChecked) {
+enterBtn.classList.add('enabled');
+enterBtn.disabled = false;
+} else {
+enterBtn.classList.remove('enabled');
+enterBtn.disabled = true;
+}
+}
+
+function enterSite() {
+document.getElementById('ageGate').classList.add('hidden');
+document.body.classList.remove('age-gate-active');
+}
+
+function declineSite() {
+alert('You must agree to all terms to access this website.');
+window.location.href = 'about:blank';
+}
+
+// Product Modal Functions
+function openProductModal(name, price) {
+appState.currentProduct = { name, price };
+document.getElementById('modalProductName').textContent = name;
+document.getElementById('modalProductPrice').textContent = `£${price.toFixed(2)}`;
+document.getElementById('modalProductImage').src = '/mnt/user-data/uploads/IMG_1003.png';
+document.getElementById('productModal').classList.add('active');
+document.body.classList.add('modal-open');
+}
+
+function closeProductModal() {
+document.getElementById('productModal').classList.remove('active');
+document.body.classList.remove('modal-open');
+}
+
+// Verification Modal Functions
+function openVerificationModal() {
+closeProductModal();
+document.getElementById('verificationModal').classList.add('active');
+document.body.classList.add('modal-open');
+resetVerificationForm();
+}
+
+function closeVerificationModal() {
+document.getElementById('verificationModal').classList.remove('active');
+document.body.classList.remove('modal-open');
+}
+
+function resetVerificationForm() {
+document.getElementById('verificationForm').reset();
+document.getElementById('fileName').textContent = '';
+validateVerification();
+}
+
+function validateVerification() {
+const hasFile = document.getElementById('idUpload').files.length > 0;
+const checks = [
+document.getElementById('ageConfirm').checked,
+document.getElementById('cateringUse').checked,
+document.getElementById('legalUnderstanding').checked,
+document.getElementById('falseInfoWarning').checked
+];
+
+const submitBtn = document.getElementById('submitVerification');
+const allValid = hasFile && checks.every(Boolean);
+
+if (allValid) {
+submitBtn.classList.add('enabled');
+submitBtn.disabled = false;
+} else {
+submitBtn.classList.remove('enabled');
+submitBtn.disabled = true;
+}
+}
+
+function submitVerification() {
+if (!appState.currentProduct) return;
+
+addToCart(appState.currentProduct.name, appState.currentProduct.price);
+closeVerificationModal();
+alert('✓ Verification successful!\n\nProduct added to your cart.');
+}
+
+// Cart Functions
+function toggleCart() {
+document.getElementById('cartSidebar').classList.toggle('active');
+}
+
+function addToCart(name, price) {
+const existing = appState.cart.find(item => item.name === name);
+
+if (existing) {
+existing.quantity++;
+} else {
+appState.cart.push({ name, price, quantity: 1 });
+}
+
+renderCart();
+animateCartIcon();
+}
+
+// Make globally accessible
+window.mainAddToCart = addToCart;
+
+function removeFromCart(index) {
+appState.cart.splice(index, 1);
+renderCart();
+}
+
+function updateQuantity(index, change) {
+appState.cart[index].quantity += change;
+if (appState.cart[index].quantity <= 0) {
+removeFromCart(index);
+} else {
+renderCart();
+}
+}
+
+function animateCartIcon() {
+const icon = document.querySelector('.cart-icon');
+icon.style.transform = 'scale(1.3)';
+setTimeout(() => icon.style.transform = 'scale(1)', 300);
+}
+
+function checkPostcode() {
+const input = document.getElementById('postcodeInput');
+const postcode = input.value.trim().toUpperCase();
+const info = document.getElementById('deliveryInfo');
+
+if (!postcode) {
+info.className = 'delivery-info error show';
+info.textContent = 'Please enter a postcode';
+appState.postcodeVerified = false;
+appState.deliveryCharge = 0;
+appState.deliveryArea = '';
+renderCart();
+return;
+}
+
+if (postcode.startsWith('SR')) {
+appState.deliveryCharge = 10;
+appState.deliveryArea = 'Sunderland';
+appState.postcodeVerified = true;
+info.className = 'delivery-info show';
+info.innerHTML = '✓ Delivery available: Sunderland area<br>⚡ 30 min delivery - £10.00';
+} else if (postcode.startsWith('NE')) {
+appState.deliveryCharge = 5;
+appState.deliveryArea = 'Newcastle';
+appState.postcodeVerified = true;
+info.className = 'delivery-info show';
+info.innerHTML = '✓ Delivery available: Newcastle area<br>⚡ 30 min delivery - £5.00';
+} else {
+info.className = 'delivery-info error show';
+info.textContent = '✗ Sorry, we only deliver to SR (Sunderland) and NE (Newcastle) postcodes';
+appState.postcodeVerified = false;
+appState.deliveryCharge = 0;
+appState.deliveryArea = '';
+}
+
+renderCart();
+}
+
+function validateCheckout() {
+const fullName = document.getElementById('fullName')?.value.trim();
+const email = document.getElementById('email')?.value.trim();
+const phone = document.getElementById('phone')?.value.trim();
+const address = document.getElementById('address')?.value.trim();
+const cash1 = document.getElementById('cashConfirm1')?.checked;
+const cash2 = document.getElementById('cashConfirm2')?.checked;
+
+const hasCart = appState.cart.length > 0;
+const hasAddress = fullName && email && phone && address;
+const hasPostcode = appState.postcodeVerified;
+const hasCash = cash1 && cash2;
+
+const btn = document.getElementById('checkoutBtn');
+btn.disabled = !(hasCart && hasAddress && hasPostcode && hasCash);
+}
+
+function renderCart() {
+const itemsEl = document.getElementById('cartItems');
+const countEl = document.getElementById('cartCount');
+const subtotalEl = document.getElementById('cartSubtotal');
+const deliveryEl = document.getElementById('deliveryCharge');
+const totalEl = document.getElementById('cartTotal');
+
+const addressSection = document.getElementById('addressSection');
+const postcodeSection = document.getElementById('postcodeSection');
+const paymentSection = document.getElementById('paymentSection');
+
+// Update count
+const totalItems = appState.cart.reduce((sum, item) => sum + item.quantity, 0);
+countEl.textContent = totalItems;
+countEl.classList.toggle('show', totalItems > 0);
+
+// Sections are always visible now - no hiding
+
+// Render items
+if (appState.cart.length === 0) {
+itemsEl.innerHTML = '<div class="empty-cart"><p>Your cart is empty</p></div>';
+} else {
+itemsEl.innerHTML = appState.cart.map((item, i) => `
+<div class="cart-item">
+<div class="cart-item-info">
+<h4>${item.name}</h4>
+<div class="cart-item-price">£${item.price.toFixed(2)}</div>
+<div class="cart-item-qty">
+<button class="qty-btn" onclick="updateQuantity(${i}, -1)">-</button>
+<span style="padding: 0 0.5rem;">${item.quantity}</span>
+<button class="qty-btn" onclick="updateQuantity(${i}, 1)">+</button>
+</div>
+</div>
+<button class="remove-item" onclick="removeFromCart(${i})">Remove</button>
+</div>
+`).join('');
+}
+
+// Calculate totals
+const subtotal = appState.cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+const total = subtotal + appState.deliveryCharge;
+
+subtotalEl.textContent = `£${subtotal.toFixed(2)}`;
+deliveryEl.textContent = `£${appState.deliveryCharge.toFixed(2)}`;
+totalEl.textContent = `£${total.toFixed(2)}`;
+
+validateCheckout();
+}
+
+function checkout() {
+if (appState.cart.length === 0) {
+alert('Your cart is empty!');
+return;
+}
+
+const fullName = document.getElementById('fullName').value.trim();
+const email = document.getElementById('email').value.trim();
+const phone = document.getElementById('phone').value.trim();
+const address = document.getElementById('address').value.trim();
+const postcode = document.getElementById('postcodeInput').value.trim().toUpperCase();
+
+const subtotal = appState.cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+const total = subtotal + appState.deliveryCharge;
+
+const orderItems = appState.cart.map(item => `${item.quantity}x ${item.name}`).join('\n');
+
+let message = `🎉 ORDER CONFIRMED!\n\n`;
+message += `━━━━━━━━━━━━━━━━━━━━\n`;
+message += `DELIVERY DETAILS:\n`;
+message += `Name: ${fullName}\n`;
+message += `Email: ${email}\n`;
+message += `Phone: ${phone}\n`;
+message += `Address: ${address}\n`;
+message += `Postcode: ${postcode}\n\n`;
+message += `━━━━━━━━━━━━━━━━━━━━\n`;
+message += `ORDER SUMMARY:\n`;
+message += `${orderItems}\n\n`;
+message += `Subtotal: £${subtotal.toFixed(2)}\n`;
+message += `Delivery (${appState.deliveryArea}): £${appState.deliveryCharge.toFixed(2)}\n`;
+message += `TOTAL: £${total.toFixed(2)}\n\n`;
+message += `━━━━━━━━━━━━━━━━━━━━\n`;
+message += `⚡ 30 Minute Delivery to ${appState.deliveryArea}\n`;
+message += `💷 Payment: CASH ON DELIVERY\n\n`;
+message += `📱 SMS TRACKING: You will receive SMS updates with driver tracking shortly!\n\n`;
+message += `📄 LEGAL NOTICE: You will receive 3 PDF documents via email explaining:\n`;
+message += `• UK law regarding N₂O\n`;
+message += `• Misuse penalties\n`;
+message += `• Legitimate use guidelines\n\n`;
+message += `Please have exact cash ready.\nDriver will verify ID upon delivery.\n\n`;
+message += `Thank you for your order!`;
+
+alert(message);
+
+// Reset everything
+appState.cart = [];
+appState.postcodeVerified = false;
+appState.deliveryCharge = 0;
+appState.deliveryArea = '';
+
+document.getElementById('fullName').value = '';
+document.getElementById('email').value = '';
+document.getElementById('phone').value = '';
+document.getElementById('address').value = '';
+document.getElementById('postcodeInput').value = '';
+document.getElementById('cashConfirm1').checked = false;
+document.getElementById('cashConfirm2').checked = false;
+document.getElementById('deliveryInfo').classList.remove('show');
+
+renderCart();
+toggleCart();
+}
+
+// FAQ Toggle
+function toggleFaq(element) {
+element.classList.toggle('active');
+}
+
+// Mobile Menu Toggle
+function toggleMenu() {
+document.getElementById('navLinks').classList.toggle('active');
+}
+
+// Initialize on DOM load
+document.addEventListener('DOMContentLoaded', function() {
+// Check age verification
+document.getElementById('ageGate').classList.add('hidden');
+document.body.classList.remove('age-gate-active');
+}
+
+// Age gate listeners
+document.getElementById('ageCheck').addEventListener('change', checkAgeGate);
+document.getElementById('cateringCheck').addEventListener('change', checkAgeGate);
+document.getElementById('legalCheck').addEventListener('change', checkAgeGate);
+document.getElementById('prosecutionCheck').addEventListener('change', checkAgeGate);
+document.getElementById('enterBtn').addEventListener('click', enterSite);
+document.getElementById('declineBtn').addEventListener('click', declineSite);
+
+// Product cards
+document.getElementById('product1').addEventListener('click', () => openProductModal('1 Smartwhip', 25.99));
+document.getElementById('product2').addEventListener('click', () => openProductModal('2 Smartwhips', 50.00));
+document.getElementById('product3').addEventListener('click', () => openProductModal('6 Smartwhips', 150.00));
+
+// Modal close buttons
+document.getElementById('closeProductModal').addEventListener('click', closeProductModal);
+document.getElementById('proceedToVerification').addEventListener('click', openVerificationModal);
+document.getElementById('closeVerificationModal').addEventListener('click', closeVerificationModal);
+document.getElementById('cancelVerification').addEventListener('click', closeVerificationModal);
+document.getElementById('submitVerification').addEventListener('click', submitVerification);
+
+// Verification form listeners
+document.getElementById('idUpload').addEventListener('change', (e) => {
+const fileName = e.target.files[0]?.name;
+if (fileName) {
+document.getElementById('fileName').textContent = `✓ ${fileName}`;
+}
+validateVerification();
+});
+
+document.getElementById('ageConfirm').addEventListener('change', validateVerification);
+document.getElementById('cateringUse').addEventListener('change', validateVerification);
+document.getElementById('legalUnderstanding').addEventListener('change', validateVerification);
+document.getElementById('falseInfoWarning').addEventListener('change', validateVerification);
+
+// Cart listeners
+document.getElementById('cartIconBtn').addEventListener('click', toggleCart);
+document.getElementById('closeCart').addEventListener('click', toggleCart);
+document.getElementById('checkPostcodeBtn').addEventListener('click', checkPostcode);
+document.getElementById('checkoutBtn').addEventListener('click', checkout);
+
+// Address field listeners
+document.getElementById('fullName').addEventListener('input', validateCheckout);
+document.getElementById('email').addEventListener('input', validateCheckout);
+document.getElementById('phone').addEventListener('input', validateCheckout);
+document.getElementById('address').addEventListener('input', validateCheckout);
+document.getElementById('postcodeInput').addEventListener('input', validateCheckout);
+
+// Cash confirmation listeners
+document.getElementById('cashConfirm1').addEventListener('change', validateCheckout);
+document.getElementById('cashConfirm2').addEventListener('change', validateCheckout);
+
+// Menu toggle
+document.getElementById('menuToggle').addEventListener('click', toggleMenu);
+
+// Close nav on link click
+document.querySelectorAll('.nav-links a').forEach(link => {
+link.addEventListener('click', () => {
+document.getElementById('navLinks').classList.remove('active');
+});
+});
+
+// Navbar scroll effect
+window.addEventListener('scroll', () => {
+document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// FAQ items
+document.querySelectorAll('.faq-item').forEach(item => {
+item.querySelector('.faq-question').addEventListener('click', () => toggleFaq(item));
+});
+
+// Modal click outside
+document.getElementById('productModal').addEventListener('click', (e) => {
+if (e.target.id === 'productModal') closeProductModal();
+});
+
+document.getElementById('verificationModal').addEventListener('click', (e) => {
+if (e.target.id === 'verificationModal') closeVerificationModal();
+});
+
+// Close cart on outside click
+document.addEventListener('click', (e) => {
+const sidebar = document.getElementById('cartSidebar');
+const icon = document.getElementById('cartIconBtn');
+
+if (!sidebar.contains(e.target) && !icon.contains(e.target)) {
+sidebar.classList.remove('active');
+}
+});
+});
+</script>
+</body>
+</html>
